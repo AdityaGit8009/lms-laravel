@@ -219,7 +219,7 @@ php artisan optimize:clear
 npm run build
 ```
 
-The default PHPUnit configuration uses in-memory SQLite. The feature suite covers registration and approval, portal access, feedback submissions, password changes, and attendance reporting and check-in.
+The PHPUnit suite requires PDO SQLite and starts from an in-memory database. Run `php --ri pdo_sqlite` to check the PHP CLI extension. The test configuration clears `DB_URL` before running migrations, so the MySQL connection in your local `.env` stays available for regular application use. The feature suite covers registration and approval, portal access, feedback submissions, password changes, and attendance reporting and check-in.
 
 ## 🔒 Security & Deployment Checklist
 
