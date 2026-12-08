@@ -1,0 +1,100 @@
+{
+    "cases": [
+        {
+            "name": "Learner 01",
+            "summary": "Inspect the answers attached to this sample learner’s session review.",
+            "metrics": [
+                [
+                    "Feedback form",
+                    "Learning session review"
+                ],
+                [
+                    "Questions answered",
+                    2
+                ],
+                [
+                    "Response",
+                    "Submitted"
+                ]
+            ],
+            "columns": [
+                "Question",
+                "Recorded answer"
+            ],
+            "rows": [
+                [
+                    "What helped?",
+                    "Live coding practice"
+                ],
+                [
+                    "What should improve?",
+                    "More time for exercises"
+                ]
+            ]
+        },
+        {
+            "name": "Learner 02",
+            "summary": "Inspect the answers attached to this sample learner’s session review.",
+            "metrics": [
+                [
+                    "Feedback form",
+                    "Learning session review"
+                ],
+                [
+                    "Questions answered",
+                    2
+                ],
+                [
+                    "Response",
+                    "Submitted"
+                ]
+            ],
+            "columns": [
+                "Question",
+                "Recorded answer"
+            ],
+            "rows": [
+                [
+                    "What helped?",
+                    "Peer feedback"
+                ],
+                [
+                    "What should improve?",
+                    "Clearer examples before the assignment"
+                ]
+            ]
+        },
+        {
+            "name": "Learner 03",
+            "summary": "Inspect the answers attached to this sample learner’s session review.",
+            "metrics": [
+                [
+                    "Feedback form",
+                    "Learning session review"
+                ],
+                [
+                    "Questions answered",
+                    2
+                ],
+                [
+                    "Response",
+                    "Submitted"
+                ]
+            ],
+            "columns": [
+                "Question",
+                "Recorded answer"
+            ],
+            "rows": [
+                [
+                    "What helped?",
+                    "Step-by-step demonstrations"
+                ],
+                [
+                    "What should improve?",
+                    "An optional revision session"
+                ]
+            ]
+        }
+    ]
+}

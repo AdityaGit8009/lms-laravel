@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback response review · LMS Laravel</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./preview.js"></script>
+</head>
+<body data-theme="teal">
+  <header class="topbar"><div><span class="product">LMS Laravel</span><span class="preview-label">Read-only preview</span></div></header>
+  <main>
+    <div class="intro">
+      <h1>Feedback response review</h1>
+      <p>Choose a sample learner to inspect the answers submitted for a learning session. This preview uses synthetic records and holds no personal or live data.</p>
+    </div>
+    <div class="controls">
+      <label>Demo learner<select id="case-picker" disabled><option value="0">Loading sample records</option></select></label>
+      <label>Filter entries<input id="row-filter" type="search" placeholder="Search by question or answer" disabled></label>
+    </div>
+    <section class="report" aria-labelledby="report-title">
+      <div class="report-heading"><h2 id="report-title">Sample report</h2><p id="report-summary"></p></div>
+      <dl id="metrics" class="metrics"></dl>
+      <div class="table-wrap"><table aria-labelledby="report-title"><thead><tr id="headings"></tr></thead><tbody id="results"></tbody></table></div>
+      <p id="result-count" role="status">Loading sample records…</p>
+    </section>
+  </main>
+  <noscript><p>Enable JavaScript to browse the sample reports.</p></noscript>
+  <footer>
+    <span>The sample responses are retrieved using the LMS staff response lookup.</span>
+    <a href="https://github.com/AdityaGit8009/lms-laravel">Repository source</a>
+  </footer>
+</body>
+</html>

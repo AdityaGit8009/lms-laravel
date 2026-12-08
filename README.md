@@ -268,3 +268,9 @@ The repository's `composer.json` declares an MIT license for the Laravel applica
 ⭐ If you find the project helpful, consider starring the repository.
 
 </div>
+
+## Public preview
+
+[Open the read-only preview](https://adityagit-lms-response-review.vercel.app) to explore feedback response review using synthetic records. The preview serves a static report snapshot, with browsing and filtering handled in the browser.
+
+After installing the application dependencies, run `php tools/generate-preview.php` from the repository root to regenerate the report from an isolated SQLite in-memory database. Serve `preview/` with a static server to open the preview locally.
